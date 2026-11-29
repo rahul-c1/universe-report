@@ -1,31 +1,31 @@
 Symbol,Name,Current Price,Market Cap (mil),RS Rating,Comp Rating,EPS Rating,SMR Rating,A/D Rating,Quality Score,% Chg 3 Months,% Chg 6 Months
-SEZL,Sezzle Inc.,143.42,4642,98,99,98,NA,NA,73.8,20.4,39.5
-ECO,Okeanis Eco Tankers Corp.,78.97,3253,99,97,99,NA,NA,73.8,22,46.1
-FIGS,FIGS Inc.,20.58,3327,99,97,99,NA,NA,73.8,40.2,64.1
-PGNY,Progyny Inc.,35.5,2630,98,99,97,NA,NA,73.7,38.4,42.7
-SN,SharkNinja Inc.,223.13,29963,98,99,96,NA,NA,73.4,23.4,99.2
-TENB,Tenable Holdings Ltd.,45.7,4388,98,98,96,NA,NA,73.2,32.9,79.5
-PLMR,Palomar Holdings Inc.,164.83,4302,96,99,97,NA,NA,73.2,26.7,44.8
-ASUR,Asure Software Inc.,10.9,316,95,99,97,NA,NA,72.9,24.8,25.6
-GCT,GigaCloud Technology Inc.,65.31,2060,98,98,94,NA,NA,72.8,31.5,71
-PAYC,Paycom Software Inc.,243.24,10882,96,99,94,NA,NA,72.6,6.2,76.5
-DCBO,Docebo Inc.,29.08,699,96,98,95,NA,NA,72.5,17.8,67.1
-MGNI,Magnite Inc.,26.04,3557,97,97,95,NA,NA,72.5,10.8,97.2
-SKWD,Skyward Specialty Insurance Group Inc.,64.78,2862,95,99,95,NA,NA,72.5,13.9,36.5
-EXEL,Exelixis Inc.,66.84,15770,97,99,92,NA,NA,72.4,23.6,33.3
-CPAC,Cementos Pacasmayo S.A.A. ADR,12.86,1186,95,99,94,NA,NA,72.3,9.8,19.5
-STGW,Stagwell Inc. Cl A,10.72,2549,98,96,94,NA,NA,72.3,22.9,64.7
-ELF,e.l.f. Beauty Inc.,107,6120,95,98,95,NA,NA,72.2,5,102.3
-RCKY,Rocky Brands Inc.,50.87,374,96,96,96,NA,NA,72.2,8.7,42.3
-UVE,Universal Insurance Holdings Inc.,48.99,1342,95,97,96,NA,NA,72.2,15.8,25.7
-CNK,Cinemark Holdings Inc.,39.4,4517,94,97,97,NA,NA,72.2,7.6,49.1
-RGA,Reinsurance Group of America Inc.,271.65,17354,93,98,97,NA,NA,72.2,11.7,26.9
-RPRX,Royalty Pharma PLC,69.42,39267,96,99,92,NA,NA,72.2,13.2,27.4
-CAH,Cardinal Health Inc.,272.94,63056,95,98,94,NA,NA,72,18.9,36
-DHT,DHT Holdings Inc.,20.91,3480,94,95,99,NA,NA,72,5.5,20.3
-VSXY,Victoria's Secret & Co.,94.52,7543,98,94,95,NA,NA,72,10.7,80.2
-OSW,OneSpaWorld Holdings Ltd.,30.49,3018,96,99,91,NA,NA,72,14.3,27.1
-TRV,Travelers Cos. Inc.,395.64,80593,93,98,96,NA,NA,72,8.8,29.1
-LLY,Eli Lilly & Co.,1361.3,1267287,93,99,94,NA,NA,71.8,8.4,27.8
-MPC,Marathon Petroleum Corp.,359.97,99979,95,93,99,NA,NA,71.8,-0.2,41.4
-CRVL,Corvel Corp.,88.09,4444,96,98,91,NA,NA,71.7,25.6,40.4
+FIGS,FIGS Inc.,22.59,3461,99,97,99,NA,NA,73.8,49.6,77.6
+TENB,Tenable Holdings Ltd.,47.21,4776,99,99,96,NA,NA,73.7,25.5,93.1
+SEZL,Sezzle Inc.,149.33,4923,98,98,98,NA,NA,73.6,18.7,28.7
+SN,SharkNinja Inc.,236.98,32762,98,99,96,NA,NA,73.4,22.9,102.6
+PGNY,Progyny Inc.,36.41,2671,97,99,97,NA,NA,73.4,40.8,42.9
+DCBO,Docebo Inc.,32.86,791,98,99,95,NA,NA,73.2,29.5,90.5
+PLMR,Palomar Holdings Inc.,167.57,4411,96,99,97,NA,NA,73.2,29.3,53.1
+ANF,Abercrombie & Fitch Co.,184.43,7509,98,99,94,NA,NA,73,26.5,126.5
+GCT,GigaCloud Technology Inc.,66.29,2198,98,99,94,NA,NA,73,28.5,72.8
+STGW,Stagwell Inc. Cl A,11.41,2730,99,98,94,NA,NA,73,28.5,63.2
+ASUR,Asure Software Inc.,11.11,324,95,99,97,NA,NA,72.9,23.9,26.3
+ECO,Okeanis Eco Tankers Corp.,81.12,3129,98,94,99,NA,NA,72.8,22.3,58.5
+MGNI,Magnite Inc.,27.08,3796,98,97,95,NA,NA,72.8,15.9,102.8
+RGA,Reinsurance Group of America Inc.,279.48,18103,94,99,97,NA,NA,72.7,13.6,35.2
+RCKY,Rocky Brands Inc.,52.5,385,96,97,96,NA,NA,72.4,15.9,37.4
+TRV,Travelers Cos. Inc.,407.29,83384,93,99,96,NA,NA,72.2,10.3,35.8
+EXEL,Exelixis Inc.,67.61,16410,96,99,92,NA,NA,72.2,22.3,35.1
+RPRX,Royalty Pharma PLC,70.86,40483,96,99,92,NA,NA,72.2,14.4,31.3
+FRO,Frontline PLC,47.66,10608,96,94,98,NA,NA,72.1,8.9,34.4
+DHT,DHT Holdings Inc.,21.83,3499,95,94,99,NA,NA,72,12.8,29.1
+PAYC,Paycom Software Inc.,245.55,11146,95,98,94,NA,NA,72,3.6,85.6
+SKWD,Skyward Specialty Insurance Group Inc.,64.29,2875,93,99,95,NA,NA,72,11.5,40.4
+FROG,JFrog Ltd.,111.52,13067,98,93,96,NA,NA,72,7.2,56.2
+HCSG,Healthcare Services Group Inc.,25.47,1715,92,99,96,NA,NA,72,11,23.6
+IBEX,IBEX Ltd.,58.63,770,99,99,87,NA,NA,71.9,57.4,88.5
+THC,Tenet Healthcare Corp.,286.29,22336,91,98,98,NA,NA,71.8,6.9,58.1
+CAH,Cardinal Health Inc.,282.86,65391,94,98,94,NA,NA,71.8,20.3,41.5
+NPK,National Presto Industries Inc.,165.8,1149,94,98,94,NA,NA,71.8,8.1,26.9
+CRCT,Cricut Inc. Cl A,8.98,1833,99,95,91,NA,NA,71.7,58.1,112.8
+CRVL,Corvel Corp.,93.47,4607,96,98,91,NA,NA,71.7,34.6,57.4
